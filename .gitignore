@@ -1,0 +1,9 @@
+# Dados brutos (não versionados)
+*.csv
+
+# Credenciais e temporários
+*.json
+.env
+.DS_Store
+Thumbs.db
+~$*
