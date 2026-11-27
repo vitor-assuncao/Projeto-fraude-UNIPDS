@@ -130,13 +130,6 @@ Depois, coloque os três arquivos originais (`compras_marco.xlsx`, `compras_abri
 
 ---
 
-## Próximos passos
-
-- [ ] Treinar um modelo de classificação usando as variáveis mais promissoras (documentos, horário, país e categoria)
-- [ ] Comparar o novo modelo com o score do modelo atual
-
----
-
 ## Tecnologias
 
 Python, Pandas, NumPy, Matplotlib, Seaborn e uv.
